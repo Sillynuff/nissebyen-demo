@@ -1,0 +1,1 @@
+body.sleigh-flight>:not(#scene):not(.prompt):not(.flight-cloud),body.on-island :is(.quests,.quests-btn,.action-btn--throw,.action-btn--slap,.hud-home){display:none!important}.flight-cloud{pointer-events:none;opacity:0;background:radial-gradient(at 15% 80%,#fff,#ebf8ff 50%,#fff);position:fixed;inset:0}
