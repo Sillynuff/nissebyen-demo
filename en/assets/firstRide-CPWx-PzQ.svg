@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 208">
+  <defs>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#536266"/>
+      <stop offset="1" stop-color="#efd8aa"/>
+    </linearGradient>
+    <radialGradient id="patina">
+      <stop offset=".55" stop-color="#fff2c8" stop-opacity="0"/>
+      <stop offset="1" stop-color="#744327" stop-opacity=".38"/>
+    </radialGradient>
+    <g id="pine">
+      <path fill="#47514b" d="M0 0l15 34-7-3 16 26-10-4 16 27-27-6v12h-6V74l-26 6 15-27-10 4 16-26-7 3z"/>
+      <path fill="#eae0c5" d="M0 0l11 25-10-5-12 5zm-4 29 4 3 6-3 11 19-16-6-18 6zm-7 22 10 4 9-4 14 20-22-7-21 6z"/>
+    </g>
+    <circle id="flake" r="2" fill="#fff6d9"/>
+    <clipPath id="frame"><rect x="9" y="9" width="302" height="185" rx="1"/></clipPath>
+  </defs>
+  <rect width="320" height="208" rx="3" fill="#fcf2d7"/>
+  <g clip-path="url(#frame)">
+    <path fill="url(#dusk)" d="M0 0h320v150H0z"/>
+    <circle fill="#fff3cd" cx="238" cy="45" r="22"/>
+    <path fill="#7a8070" d="M0 89L69 43l21 17 37-22 56 41 35-18 30 16 44-36 28 8v105H0z"/>
+    <path fill="#ede0bc" d="M25 73l44-30 20 17-21-6-10 11-1-6zM96 57l31-19 40 29-31-14-7 6-9-10z"/>
+    <path fill="#faf0d9" d="M0 101q74-25 158 4Q230 122 320 80v120H0z"/>
+    <use href="#pine" transform="translate(22 13) scale(1.4)"/>
+    <use href="#pine" transform="translate(57 55) scale(.72)"/>
+    <use href="#pine" transform="translate(293 22) scale(1.25)"/>
+    <use href="#pine" transform="translate(260 65) scale(.66)"/>
+    <path fill="#dbcead" d="M0 129q98-38 166-12t154-6v89H0z"/>
+    <path fill="#fff6e0" d="M0 122q76-24 130 16t190-12v74H0z"/>
+    <ellipse cx="165" cy="165" rx="125" ry="10" fill="#b8ad97"/>
+    <g stroke="#49332a" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Runners, sack and the woolly coat -->
+      <path d="M93 132l-9 29m119-28 11 27M60 162h183q30 0 32-17t-15-5" fill="none" stroke-width="7"/>
+      <path d="M58 131Q12 108 69 73L56 59l22-5 7 20q32 19 18 57" fill="#96724b" stroke-width="4"/>
+      <path d="M62 76l27-6" stroke-width="5"/>
+      <path d="M83 126q-2-49 40-49t43 52" fill="#983d29" stroke-width="4"/>
+      <path d="M134 83q23 13 33 9l9 18q-33 14-50-6" fill="#a34330" stroke-width="4"/>
+      <path d="M160 92l9 20" stroke="#ffead0" stroke-width="11"/>
+      <ellipse cx="176" cy="96" rx="11" ry="10" fill="#693929" stroke-width="3"/>
+      <!-- Julenissen -->
+      <path d="M87 66Q81 43 118 37q44-4 41 34 7 27-41 40-44-25-31-45" fill="#fff0d1" stroke-width="4"/>
+      <ellipse cx="125" cy="64" rx="28" ry="21" fill="#dfac78" stroke-width="2"/>
+      <path d="M88 51Q103 10 82 26l-12 7q16-25 48-16 31 4 39 38" fill="#a44430" stroke-width="4"/>
+      <circle cx="72" cy="34" r="10" fill="#ffefcf" stroke-width="3"/>
+      <path d="M85 51q37-19 75 0l-2 10q-35-13-70 2z" fill="#fff4d9" stroke-width="3"/>
+      <path d="M115 64v3m27-4v3" stroke-width="5"/>
+      <path d="M115 78q12 21 26 0" fill="#693929" stroke-width="2"/>
+      <path d="M128 78q-14 16-29 0 12 1 18-6h21q6 5 16 3-8 15-26 3" fill="#fff3d8" stroke-width="2"/>
+      <ellipse cx="129" cy="72" rx="9" ry="6" fill="#bd6140" stroke-width="2"/>
+      <!-- The little passenger, her dark paw and the crumbs are in the torn corner. -->
+      <path d="M192 120q-30-13-16 6t36-4" fill="#faf0d4" stroke-width="4"/>
+      <path d="M189 133q-1-39 26-42 26-1 27 39" fill="#554a3d" stroke-width="3"/>
+      <path d="M192 91Q188 53 223 60q27 1 19 35-2 21-27 19-22 0-23-23z" fill="#fff9e5" stroke-width="4"/>
+      <path d="M222 61q24 2 20 29l-18 3z" fill="#514437" stroke-width="2"/>
+      <path d="M205 64q-10-17-20-6-13 15-1 29 11 6 21-23z" fill="#fff9e5" stroke-width="4"/>
+      <path d="M231 63q8-10 18-3 18 20 4 33-13 7-22-30z" fill="#433a32" stroke-width="4"/>
+      <circle cx="206" cy="81" r="3"/><circle cx="231" cy="81" r="3" fill="#211815"/>
+      <path d="M210 99q5 21 13 5v-7" fill="#b95940" stroke-width="2"/>
+      <ellipse cx="216" cy="92" rx="8" ry="5" fill="#302921"/>
+      <path d="M216 94q0 11-12 4m12-4q3 12 12 3" fill="none" stroke-width="3"/>
+      <path d="M193 111l39 6" stroke="#af4830" stroke-width="7"/>
+      <path d="M57 85q14 45 90 41l97-3 8-12q7 21-17 35H82z" fill="#9d442c" stroke-width="5"/>
+      <path d="M73 113q37 36 168 17" fill="none" stroke="#eab667" stroke-width="5"/>
+      <ellipse cx="225" cy="125" rx="10" ry="8" fill="#302921" stroke-width="3"/>
+      <ellipse cx="202" cy="125" rx="9" ry="7" fill="#fdf1cf" stroke-width="3"/>
+    </g>
+    <g fill="#995931"><circle cx="204" cy="154" r="3"/><circle cx="193" cy="166" r="2"/><circle cx="175" cy="181" r="3"/><circle cx="165" cy="178" r="1.5"/></g>
+    <g fill="#efe4ca">
+      <use href="#flake" x="42" y="47"/><use href="#flake" x="22" y="89"/><use href="#flake" x="52" y="19"/>
+      <use href="#flake" x="174" y="40"/><use href="#flake" x="203" y="30"/><use href="#flake" x="264" y="76"/>
+      <use href="#flake" x="277" y="23"/><use href="#flake" x="46" y="103"/><use href="#flake" x="107" y="115"/>
+      <use href="#flake" x="173" y="76"/><use href="#flake" x="290" y="109"/>
+    </g>
+    <path fill="url(#patina)" d="M0 0h320v208H0z"/>
+  </g>
+</svg>

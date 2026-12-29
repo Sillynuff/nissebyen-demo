@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      // The village itself, asked for while the game's code is on its way: it used to wait for all of it. client/src/api.js (askedAhead) takes the answer
+      if ('demo' !== 'demo') {
+        const page = new URLSearchParams(location.search);
+        let token = null;
+        try {
+          if (!/^\/tv\/?$/.test(location.pathname) && !page.has('skjerm')) token = page.get('t') || localStorage.getItem('santa-village-token');
+        } catch {}
+        const path = token ? '/village' : '/public';
+        window.askedAhead = { path, token, answer: fetch('/api' + path, { headers: { 'content-type': 'application/json', ...(token && { 'x-token': token }) } }) };
+        window.askedAhead.answer.catch(() => {});
+      }
+    </script>
+    <title>Nisseville</title>
+    <meta name="description" content="A cosy village where nisser meet in the run-up to Christmas." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>" />
+    <script type="module" crossorigin src="./assets/main-DXevCZqi.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-XKyaHtl9.js">
+    <link rel="modulepreload" crossorigin href="./assets/three-DAiSMgNy.js">
+    <link rel="modulepreload" crossorigin href="./assets/BufferGeometryUtils-BlvYM1um.js">
+    <link rel="modulepreload" crossorigin href="./assets/copyGeometry-Cl3Wu19p.js">
+    <link rel="modulepreload" crossorigin href="./assets/fort-CmSVWRwT.js">
+    <link rel="modulepreload" crossorigin href="./assets/three.module-C--hOFXo.js">
+    <link rel="modulepreload" crossorigin href="./assets/leirPlace-B4bYFBAC.js">
+    <link rel="modulepreload" crossorigin href="./assets/rim-BnzEf-B2.js">
+    <link rel="modulepreload" crossorigin href="./assets/animalKit-BB3Ow3P6.js">
+    <link rel="modulepreload" crossorigin href="./assets/fur-DDjNcTEv.js">
+    <link rel="modulepreload" crossorigin href="./assets/zones-BbwctcqM.js">
+    <link rel="modulepreload" crossorigin href="./assets/crowd-cJuzKcuP.js">
+    <link rel="modulepreload" crossorigin href="./assets/rigid-CXhueqOd.js">
+    <link rel="modulepreload" crossorigin href="./assets/cat-B_FrGyTV.js">
+    <link rel="modulepreload" crossorigin href="./assets/langvatnet-CR-Si0W0.js">
+    <link rel="modulepreload" crossorigin href="./assets/globeLocations-CbTiK8bn.js">
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-DclECHGd.js">
+    <link rel="modulepreload" crossorigin href="./assets/curling-BOphM97f.js">
+    <link rel="modulepreload" crossorigin href="./assets/lanterns-D-fwmMtW.js">
+    <link rel="modulepreload" crossorigin href="./assets/fjordGate-CRtBD-A7.js">
+    <link rel="modulepreload" crossorigin href="./assets/mountain-CL3E99B4.js">
+    <link rel="modulepreload" crossorigin href="./assets/ground-DyXgvx52.js">
+    <link rel="modulepreload" crossorigin href="./assets/collide-vUKyLoQv.js">
+    <link rel="modulepreload" crossorigin href="./assets/dom-C_rCqQUr.js">
+    <link rel="modulepreload" crossorigin href="./assets/illustrations-CXV5koAk.js">
+    <link rel="modulepreload" crossorigin href="./assets/cats-CyAIaAnL.js">
+    <link rel="modulepreload" crossorigin href="./assets/RoundedBoxGeometry-YxJz4u8p.js">
+    <link rel="modulepreload" crossorigin href="./assets/crafts-BnKwQVi2.js">
+    <link rel="modulepreload" crossorigin href="./assets/textures-9JY9y7FW.js">
+    <link rel="modulepreload" crossorigin href="./assets/buildings-DCUQiwdi.js">
+    <link rel="modulepreload" crossorigin href="./assets/flora-CWlIfcz1.js">
+    <link rel="modulepreload" crossorigin href="./assets/travel-mymYZbWy.js">
+    <link rel="modulepreload" crossorigin href="./assets/adventStyle-BgVqKIme.js">
+    <link rel="modulepreload" crossorigin href="./assets/cabins-DJvOL9ZT.js">
+    <link rel="modulepreload" crossorigin href="./assets/friendModels-Bejf4rZ6.js">
+    <link rel="modulepreload" crossorigin href="./assets/rimShop-DJEO9i3S.js">
+    <link rel="modulepreload" crossorigin href="./assets/trophies-BfjWIfrt.js">
+    <link rel="modulepreload" crossorigin href="./assets/rooms-Cnnn87f8.js">
+    <link rel="modulepreload" crossorigin href="./assets/furnitureKit-fHt-T5OD.js">
+    <link rel="modulepreload" crossorigin href="./assets/furniture-pO4Vl6qW.js">
+    <link rel="modulepreload" crossorigin href="./assets/globeCase-CEwelIt_.js">
+    <link rel="modulepreload" crossorigin href="./assets/edition-CN02DJhz.js">
+    <link rel="modulepreload" crossorigin href="./assets/fishing-BCd7wdYI.js">
+    <link rel="modulepreload" crossorigin href="./assets/fishBook-Co9S4bnY.js">
+    <link rel="modulepreload" crossorigin href="./assets/craftModels-C44Ysn8O.js">
+    <link rel="modulepreload" crossorigin href="./assets/cabinModel-C8q9AYle.js">
+    <link rel="modulepreload" crossorigin href="./assets/bakehouse-CCnK0FUO.js">
+    <link rel="modulepreload" crossorigin href="./assets/animalLife-DQjSv9NO.js">
+    <link rel="modulepreload" crossorigin href="./assets/reindeer-DOZLpWwN.js">
+    <link rel="modulepreload" crossorigin href="./assets/formal-BXw1vxvw.js">
+    <link rel="modulepreload" crossorigin href="./assets/character-CqeZ0gll.js">
+    <link rel="modulepreload" crossorigin href="./assets/character-DH421fdi.js">
+    <link rel="modulepreload" crossorigin href="./assets/necklaces-FW3_QfsU.js">
+    <link rel="modulepreload" crossorigin href="./assets/bloss-CXWW2QkN.js">
+    <link rel="modulepreload" crossorigin href="./assets/owl-BUWwVe63.js">
+    <link rel="modulepreload" crossorigin href="./assets/glitchLog-Ccxal8j8.js">
+    <link rel="modulepreload" crossorigin href="./assets/sweaterArt-DvBhb3P9.js">
+    <link rel="modulepreload" crossorigin href="./assets/avatar-CXi_0lmR.js">
+    <link rel="modulepreload" crossorigin href="./assets/scenery-BfQXTryS.js">
+    <link rel="modulepreload" crossorigin href="./assets/folkShapes-RPAEL5jt.js">
+    <link rel="modulepreload" crossorigin href="./assets/audio-T1zjREte.js">
+    <link rel="modulepreload" crossorigin href="./assets/mythMotion-_ArvAIfV.js">
+    <link rel="modulepreload" crossorigin href="./assets/pets-CXNWqXqV.js">
+    <link rel="modulepreload" crossorigin href="./assets/pets-BX53ddzL.js">
+    <link rel="modulepreload" crossorigin href="./assets/physics3d-DmJHjlN1.js">
+    <link rel="modulepreload" crossorigin href="./assets/urverkDialogs-IReZCgRF.js">
+    <link rel="modulepreload" crossorigin href="./assets/speechBubble-NAs6dtqI.js">
+    <link rel="modulepreload" crossorigin href="./assets/conversation-DoxFg-tq.js">
+    <link rel="modulepreload" crossorigin href="./assets/characters-QuT2ZNmX.js">
+    <link rel="modulepreload" crossorigin href="./assets/demo-DWROw45l.js">
+    <link rel="modulepreload" crossorigin href="./assets/api-CAzv4nh-.js">
+    <link rel="modulepreload" crossorigin href="./assets/devClock-CRRosIsl.js">
+    <link rel="modulepreload" crossorigin href="./assets/guests-DKkwkkBe.js">
+    <link rel="modulepreload" crossorigin href="./assets/greeter-DZv0_bSk.js">
+    <link rel="modulepreload" crossorigin href="./assets/symbols-CcTwbYeT.js">
+    <link rel="modulepreload" crossorigin href="./assets/controls-DQWAP_gV.js">
+    <link rel="modulepreload" crossorigin href="./assets/songs-CL0_rWgE.js">
+    <link rel="modulepreload" crossorigin href="./assets/giftPlace-yC8zrvno.js">
+    <link rel="modulepreload" crossorigin href="./assets/audience-DEF6W0I8.js">
+    <link rel="modulepreload" crossorigin href="./assets/tarnGate-BoyGDwza.js">
+    <link rel="modulepreload" crossorigin href="./assets/fieldguide-D6_rjUuy.js">
+    <link rel="modulepreload" crossorigin href="./assets/panelLayout-BoKhzPtm.js">
+    <link rel="modulepreload" crossorigin href="./assets/stageShaders-B4vUlreR.js">
+    <link rel="modulepreload" crossorigin href="./assets/snowballs-DTx8unvX.js">
+    <link rel="modulepreload" crossorigin href="./assets/photos-Ck2fEnEa.js">
+    <link rel="modulepreload" crossorigin href="./assets/nidhogg-2qQ7sQKs.js">
+    <link rel="modulepreload" crossorigin href="./assets/towerElf-BJAB3CzQ.js">
+    <link rel="stylesheet" crossorigin href="./assets/main-BkWm7eqM.css">
+    <script>{const l=(r,h)=>{const e=document.createElement('link');e.rel=r;e.href=h;e.crossOrigin='';if(r==='preload')e.as='fetch';document.head.append(e)};l('preload','sql-wasm-browser.wasm');l('modulepreload','./assets/server-BaoPVDvv.js');try{if(!localStorage.length&&'DecompressionStream'in window)l('preload','nissebyen-demo.db.z')}catch{}}</script>
+  </head>
+  <body>
+    <canvas id="scene" tabindex="-1" aria-label="The 3D village of Nisseville"></canvas>
+    <div id="loading">
+      <!-- An elf's hat folded in paper that fills from the brim to the pompom (README «The loading screen»). It moves by CSS transforms and opacity alone, as the main thread is busy. data-i: the order they light in; the brim lies on top -->
+      <div class="loading-hat" role="progressbar" aria-label="Loading the village" aria-valuemin="0" aria-valuemax="100">
+        <svg class="bit" data-i="6" viewBox="-73 15 146 54" style="left: 4.44%; top: 67.33%; width: 64.89%; height: 21.51%" aria-hidden="true"><path fill="#e24a49" stroke="#e24a49" d="M-72 68L-6.5 68L-30.5 18L-70.3 18.8Z" /><path fill="#c92f36" stroke="#c92f36" d="M-6.5 68L40.3 68L13.4 17.1L-30.5 18Z" /><path fill="#951a27" stroke="#951a27" d="M40.3 68L72 68L64.7 16.1L13.4 17.1Z" /></svg>
+        <svg class="bit" data-i="7" viewBox="-72 -34 138 54" style="left: 4.89%; top: 47.81%; width: 61.33%; height: 21.51%" aria-hidden="true"><path fill="#ee5a55" stroke="#ee5a55" d="M-70.3 18.8L-30.5 18L-7.3 -28L-64.2 -32.5Z" /><path fill="#d93a3d" stroke="#d93a3d" d="M-30.5 18L13.4 17.1L33.3 -24.7L-7.3 -28Z" /><path fill="#a9202c" stroke="#a9202c" d="M13.4 17.1L64.7 16.1L60.8 -22.5L33.3 -24.7Z" /></svg>
+        <svg class="bit" data-i="8" viewBox="-66 -80 128 59" style="left: 7.56%; top: 29.48%; width: 56.89%; height: 23.51%" aria-hidden="true"><path fill="#e24a49" stroke="#e24a49" d="M-64.2 -32.5L-7.3 -28L-18.9 -70.1L-51.7 -78.1Z" /><path fill="#c92f36" stroke="#c92f36" d="M-7.3 -28L33.3 -24.7L17.3 -61.3L-18.9 -70.1Z" /><path fill="#951a27" stroke="#951a27" d="M33.3 -24.7L60.8 -22.5L59.6 -51L17.3 -61.3Z" /></svg>
+        <svg class="bit" data-i="9" viewBox="-53 -118 114 68" style="left: 13.33%; top: 14.34%; width: 50.67%; height: 27.09%" aria-hidden="true"><path fill="#ee5a55" stroke="#ee5a55" d="M-51.7 -78.1L-18.9 -70.1L10.2 -94.4L-30.4 -116.9Z" /><path fill="#d93a3d" stroke="#d93a3d" d="M-18.9 -70.1L17.3 -61.3L39.2 -78.4L10.2 -94.4Z" /><path fill="#a9202c" stroke="#a9202c" d="M17.3 -61.3L59.6 -51L58.8 -67.5L39.2 -78.4Z" /></svg>
+        <svg class="bit" data-i="10" viewBox="-32 -146 92 80" style="left: 22.67%; top: 3.19%; width: 40.89%; height: 31.87%" aria-hidden="true"><path fill="#e24a49" stroke="#e24a49" d="M-30.4 -116.9L10.2 -94.4L16.3 -126.5L2.6 -144.8Z" /><path fill="#c92f36" stroke="#c92f36" d="M10.2 -94.4L39.2 -78.4L31.3 -106.4L16.3 -126.5Z" /><path fill="#951a27" stroke="#951a27" d="M39.2 -78.4L58.8 -67.5L48.9 -82.9L31.3 -106.4Z" /></svg>
+        <svg class="bit" data-i="11" viewBox="1 -154 52 73" style="left: 37.33%; top: 0%; width: 23.11%; height: 29.08%" aria-hidden="true"><path fill="#ee5a55" stroke="#ee5a55" d="M2.6 -144.8L16.3 -126.5L46.7 -121.2L42.4 -152.5Z" /><path fill="#d93a3d" stroke="#d93a3d" d="M16.3 -126.5L31.3 -106.4L49.7 -98.9L46.7 -121.2Z" /><path fill="#a9202c" stroke="#a9202c" d="M31.3 -106.4L48.9 -82.9L51.8 -83.7L49.7 -98.9Z" /></svg>
+        <svg class="bit" data-i="12" viewBox="41 -154 35 72" style="left: 55.11%; top: 0%; width: 15.56%; height: 28.69%" aria-hidden="true"><path fill="#e24a49" stroke="#e24a49" d="M42.4 -152.5L46.7 -121.2L71 -126.2L75 -141.3Z" /><path fill="#c92f36" stroke="#c92f36" d="M46.7 -121.2L49.7 -98.9L66.6 -109.5L71 -126.2Z" /><path fill="#951a27" stroke="#951a27" d="M49.7 -98.9L51.8 -83.7L61.5 -89.9L66.6 -109.5Z" /></svg>
+        <svg class="bit" data-i="13" viewBox="60 -143 40 55" style="left: 63.56%; top: 4.38%; width: 17.78%; height: 21.91%" aria-hidden="true"><path fill="#ee5a55" stroke="#ee5a55" d="M75 -141.3L71 -126.2L91.2 -107.7L98.7 -121.2Z" /><path fill="#d93a3d" stroke="#d93a3d" d="M71 -126.2L66.6 -109.5L85.9 -98.1L91.2 -107.7Z" /><path fill="#a9202c" stroke="#a9202c" d="M66.6 -109.5L61.5 -89.9L82.3 -91.6L85.9 -98.1Z" /></svg>
+        <svg class="bit" data-i="14" viewBox="81 -123 37 38" style="left: 72.89%; top: 12.35%; width: 16.44%; height: 15.14%" aria-hidden="true"><path fill="#e24a49" stroke="#e24a49" d="M98.7 -121.2L91.2 -107.7L113.8 -94.3L116.3 -97.5Z" /><path fill="#c92f36" stroke="#c92f36" d="M91.2 -107.7L85.9 -98.1L111 -90.7L113.8 -94.3Z" /><path fill="#951a27" stroke="#951a27" d="M85.9 -98.1L82.3 -91.6L107.7 -86.5L111 -90.7Z" /></svg>
+        <svg class="bit" data-i="15" viewBox="102 -104 40 40" style="left: 82.22%; top: 19.92%; width: 17.78%; height: 15.94%" aria-hidden="true"><path fill="#c3d3e6" stroke="#c3d3e6" d="M122.4 -84.2L139.6 -84.2L140.9 -76.5Z" /><path fill="#c3d3e6" stroke="#c3d3e6" d="M122.4 -84.2L140.9 -76.5L134.5 -72Z" /><path fill="#c3d3e6" stroke="#c3d3e6" d="M122.4 -84.2L134.5 -72L130 -65.7Z" /><path fill="#c3d3e6" stroke="#c3d3e6" d="M122.4 -84.2L130 -65.7L122.4 -67Z" /><path fill="#c3d3e6" stroke="#c3d3e6" d="M122.4 -84.2L122.4 -67L114.7 -65.7Z" /><path fill="#e6e6e4" stroke="#e6e6e4" d="M122.4 -84.2L114.7 -65.7L110.2 -72Z" /><path fill="#fffdf6" stroke="#fffdf6" d="M122.4 -84.2L110.2 -72L103.9 -76.5Z" /><path fill="#fff6e4" stroke="#fff6e4" d="M122.4 -84.2L103.9 -76.5L105.2 -84.2Z" /><path fill="#fffdf6" stroke="#fffdf6" d="M122.4 -84.2L105.2 -84.2L103.9 -91.8Z" /><path fill="#fff6e4" stroke="#fff6e4" d="M122.4 -84.2L103.9 -91.8L110.2 -96.3Z" /><path fill="#fffdf6" stroke="#fffdf6" d="M122.4 -84.2L110.2 -96.3L114.7 -102.7Z" /><path fill="#fff6e4" stroke="#fff6e4" d="M122.4 -84.2L114.7 -102.7L122.4 -101.4Z" /><path fill="#fffdf6" stroke="#fffdf6" d="M122.4 -84.2L122.4 -101.4L130 -102.7Z" /><path fill="#fff6e4" stroke="#fff6e4" d="M122.4 -84.2L130 -102.7L134.5 -96.3Z" /><path fill="#eee9dc" stroke="#eee9dc" d="M122.4 -84.2L134.5 -96.3L140.9 -91.8Z" /><path fill="#e6e6e4" stroke="#e6e6e4" d="M122.4 -84.2L140.9 -91.8L139.6 -84.2Z" /></svg>
+        <svg class="bit" data-i="0" viewBox="-83 48 30 43" style="left: 0%; top: 80.48%; width: 13.33%; height: 17.13%" aria-hidden="true"><path fill="#fff6e4" stroke="#fff6e4" d="M-82 49L-68.3 49.1L-68.3 89.1L-82 83Z" /><path fill="#c3d3e6" stroke="#c3d3e6" d="M-68.3 49.1L-54.7 54.6L-54.7 88.6L-68.3 89.1Z" /></svg>
+        <svg class="bit" data-i="1" viewBox="-56 52 30 43" style="left: 12%; top: 82.07%; width: 13.33%; height: 17.13%" aria-hidden="true"><path fill="#fff6e4" stroke="#fff6e4" d="M-54.7 54.6L-41 53.5L-41 93.5L-54.7 88.6Z" /><path fill="#c3d3e6" stroke="#c3d3e6" d="M-41 53.5L-27.3 57.9L-27.3 91.9L-41 93.5Z" /></svg>
+        <svg class="bit" data-i="2" viewBox="-29 54 30 43" style="left: 24%; top: 82.87%; width: 13.33%; height: 17.13%" aria-hidden="true"><path fill="#fff6e4" stroke="#fff6e4" d="M-27.3 57.9L-13.7 55.7L-13.7 95.7L-27.3 91.9Z" /><path fill="#c3d3e6" stroke="#c3d3e6" d="M-13.7 55.7L0 59L0 93L-13.7 95.7Z" /></svg>
+        <svg class="bit" data-i="3" viewBox="-1 54 30 43" style="left: 36.44%; top: 82.87%; width: 13.33%; height: 17.13%" aria-hidden="true"><path fill="#fff6e4" stroke="#fff6e4" d="M0 59L13.7 55.7L13.7 95.7L0 93Z" /><path fill="#c3d3e6" stroke="#c3d3e6" d="M13.7 55.7L27.3 57.9L27.3 91.9L13.7 95.7Z" /></svg>
+        <svg class="bit" data-i="4" viewBox="26 52 30 43" style="left: 48.44%; top: 82.07%; width: 13.33%; height: 17.13%" aria-hidden="true"><path fill="#fff6e4" stroke="#fff6e4" d="M27.3 57.9L41 53.5L41 93.5L27.3 91.9Z" /><path fill="#c3d3e6" stroke="#c3d3e6" d="M41 53.5L54.7 54.6L54.7 88.6L41 93.5Z" /></svg>
+        <svg class="bit" data-i="5" viewBox="53 48 30 43" style="left: 60.44%; top: 80.48%; width: 13.33%; height: 17.13%" aria-hidden="true"><path fill="#fff6e4" stroke="#fff6e4" d="M54.7 54.6L68.3 49.1L68.3 89.1L54.7 88.6Z" /><path fill="#c3d3e6" stroke="#c3d3e6" d="M68.3 49.1L82 49L82 83L68.3 89.1Z" /></svg>
+      </div>
+      <h1>Nisseville</h1>
+      <p>Shovelling the paths …</p>
+    </div>
+  </body>
+</html>

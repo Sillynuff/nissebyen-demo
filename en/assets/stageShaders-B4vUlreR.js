@@ -1,0 +1,1 @@
+function e(e,t,n,r=t){e.compile(r,n,r===t?null:t);let i=e.info.programs.filter(e=>!e.isReady()),a=performance.now()+8e3;return()=>(i.length&&(i=performance.now()<a?i.filter(e=>!e.isReady()):[]),!i.length)}var t=typeof matchMedia==`function`&&!matchMedia(`(pointer: coarse)`).matches;function n(e){return e.debug.checkShaderErrors=!1,e}export{n,e as r,t};

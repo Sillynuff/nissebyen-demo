@@ -1,0 +1,1 @@
+var e=[{id:`krem`,label:`Cream`},{id:`gran`,label:`Spruce`},{id:`sno`,label:`Snowflakes`},{id:`kake`,label:`Gingerbread`}],t=t=>e.some(e=>e.id===t);function n(e){let t=[...e.replace(/\s+/g,` `).trim()];return t.length>80?t.slice(0,79).join(``).trimEnd()+`…`:t.join(``)}export{n,t as r,e as t};

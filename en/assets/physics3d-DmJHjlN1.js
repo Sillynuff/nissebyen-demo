@@ -1,0 +1,1 @@
+import{t as e}from"./preload-helper-DclECHGd.js";var t,n;function r(){return n??=e(async()=>{let{default:e}=await import(`./rapier-qc_B8Wrv.js`);return{default:e}},[],import.meta.url).then(async({default:e})=>{await e.init(),t=e}).catch(e=>{throw n=null,e})}var i=()=>!!t;export{i as n,r,t};

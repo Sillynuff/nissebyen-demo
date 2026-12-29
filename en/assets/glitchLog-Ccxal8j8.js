@@ -1,0 +1,2 @@
+var e=`santa-village-log`;function t(t,n){console.warn(`[village]`,t);let r=n?.split(`
+`)[1]?.trim();try{let n=JSON.parse(localStorage.getItem(e)??`[]`);n.push({at:new Date().toISOString(),message:`${t}${r?` ${r}`:``}`.slice(0,300)}),localStorage.setItem(e,JSON.stringify(n.slice(-20)))}catch{}}function n(){try{return JSON.parse(localStorage.getItem(e)??`[]`)}catch{return[]}}function r(){try{localStorage.removeItem(e)}catch{}}export{n,t as r,r as t};
