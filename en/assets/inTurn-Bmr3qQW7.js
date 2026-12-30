@@ -1,0 +1,1 @@
+function e(e,t=25){let n=()=>{e.shift()(),e.length&&setTimeout(n,t)};setTimeout(n,t)}export{e as t};

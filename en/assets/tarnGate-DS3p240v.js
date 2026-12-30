@@ -1,0 +1,1 @@
+import{D as e}from"./langvatnet-CR-Si0W0.js";import{a as t,u as n}from"./fjordGate-CRtBD-A7.js";t.x,t.z,t.r,t.r,t.y,n.x,n.z,n.rx,n.rz,n.y+.044;var r={on:null,look:null,under:!1,step:null,swimmers:null,rung:[]},i={under:!1},a=2;function o(t,n,i=0){return r.on&&n<-470&&t>-300&&e(t,n,-Math.max(i,a))?r.on:null}function s(e,t){return null}export{s as i,o as n,i as r,r as t};
