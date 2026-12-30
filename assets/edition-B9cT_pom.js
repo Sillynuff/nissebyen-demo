@@ -1,0 +1,1 @@
+var e=`Kløver`;export{e as t};

@@ -1,0 +1,1 @@
+var e=e=>String(e?.giftPlace??``).trim()||(e?.work===`off`?`under juletreet`:`under juletreet på kontoret`);export{e as t};

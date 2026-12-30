@@ -1,0 +1,1 @@
+var e={x:25,z:-350};function t(t,n){let r=t-e.x,i=n-e.z,a=r/160,o=i/(i>0?150:72),s=Math.atan2(r,i),c=1+.1*Math.sin(3*s+1.1)+.05*Math.sin(7*s+.4);return Math.hypot(a,o)/c}var n=.085,r=.3;export{t as i,n,r,e as t};

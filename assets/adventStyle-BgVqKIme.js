@@ -1,0 +1,1 @@
+var e={red:{door:[`#c8323a`,`#9e2229`],number:`#fff3d6`},green:{door:[`#2a7a4f`,`#1a5536`],number:`#f5d27a`},cream:{door:[`#fbf1dc`,`#ecd9b4`],number:`#b8282f`},gold:{door:[`#f5d27a`,`#d9a63c`],number:`#9e2229`}};function t(e,t,n=6){return t===24?`gold`:[`red`,`green`,`cream`][(e%n+2*Math.floor(e/n))%3]}export{t as n,e as t};

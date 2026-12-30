@@ -1,0 +1,14 @@
+var e={elf:`<path d="M21 27 Q27 15 36 13 M40 17 Q43 23 44 27 M20 26 Q24 24.6 28 26 Q32 24.6 36 26 Q40 24.6 44 26 C49 27 48 34 44 34 Q40 35.4 36 34 Q32 35.4 28 34 Q24 35.4 20 34 C16 34 15 27 20 26 Z M19 35 C16 58 48 58 45 35 M19 35L11 32 Q13 40 19 42 M45 35 53 32Q51 40 45 42 M28.5 45.6Q32 48.9 35.5 45.6"/>
+    <circle cx="40" cy="13" r="4.1"/>
+    <circle cx="27" cy="40.8" r="1.7" fill="currentColor" stroke="none"/>
+    <circle cx="37" cy="40.8" r="1.7" fill="currentColor" stroke="none"/>`,basket:`<path d="M19 28C19 7 45 7 45 28 M15 28H49Q52 28 52 32T49 36H15Q12 36 12 32T15 28Z M16 36 20 49Q20.6 52 24 52H40Q43.4 52 44 49L48 36 M26 41 27 47 M38 41 37 47"/>`,trophy:`<path d="M29 45V40Q18 34 18 15H46Q46 34 35 40V45 M18.4 21C9 14 4 31 23.5 35 M45.6 21C55 14 60 31 40.5 35 M22 52Q22 45 28 45H36Q42 45 42 52Z"/>
+    <path d="M32 20 34.2 24.45 39.1 25.1 35.55 28.6 36.4 33.4 32 31.15 27.6 33.4 28.45 28.6 24.9 25.1 29.8 24.45Z" fill="currentColor" stroke="none"/>`,album:`<path d="M16 17 H48 Q51 17 51 20 V45Q51 48 48 48 H16Q13 48 13 45V20Q13 17 16 17Z M13 40 25 30 33 37 40 31 51 41 M13 42H51"/>
+    <circle cx="38" cy="25" r="3.4" fill="currentColor" stroke="none"/>`,map:`<path d="M13 21 26 15 38 20 51 14 V43L38 49 26 44 13 50ZM26 15V44M38 20V49"/>`,nissebook:`<path d="M17 46V17q0-4 5-4h25v32H22q-5 0-5 4t5 4h25 M44 46v6 M23 14v30"/>
+    <path d="M35 37l-7-7c-5-6 2-12 7-6 5-6 12 0 7 6Z" fill="currentColor" stroke="none"/>`,tasks:`<path d="M24 16H20 Q17 16 17 19V48Q17 51 20 51H44Q47 51 47 48V19Q47 16 44 16H40 M25 12H39V20H25Z M23 29 26 32 31 26 M35 29H41 M23 41 26 44 31 38 M35 41H41"/>`,sound:`<path d="M12 26 H20 L32 16V48L20 38H12Z M39 25Q46 32 39 39 M45 19Q58 32 45 45"/>`,mute:`<path d="M12 26 H20 L32 16V48L20 38H12Z M40 26 51 38 M51 26 40 38"/>`,help:`<path d="M22 24C22 10 44 10 42 24 C41 31 32 30 32 38"/>
+    <circle cx="32" cy="47" r="2.5" fill="currentColor" stroke="none"/>`,menu:`<path d="M15 21H49M15 32H49M15 43H49"/>`,history:`<path d="M16 42 Q20 37 20 29C20 11 44 11 44 29Q44 37 48 42Z M32 13 V16 M27 47Q32 54 37 47"/>`,settings:`<path d="M16 19H21M29 19H48 M13 32H35M43 32H51 M16 45H23M31 45H48"/>
+    <circle cx="25" cy="19" r="4"/>
+    <circle cx="39" cy="32" r="4"/>
+    <circle cx="27" cy="45" r="4"/>`};function t(t){let n=document.createElement(`span`);return n.className=`village-symbol`,n.dataset.symbol=t,n.setAttribute(`aria-hidden`,`true`),n.innerHTML=`<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.85" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="32" cy="32" r="30.75" fill="var(--gingerbread)" stroke-width="2.5"/>
+    ${e[t]}
+  </svg>`,n}function n(e,n,...r){let i=document.createElement(`div`);i.className=`empty-state`;let a=document.createElement(`h3`);return a.textContent=n,i.append(t(e),a,...r.filter(Boolean)),i}export{t as n,n as t};

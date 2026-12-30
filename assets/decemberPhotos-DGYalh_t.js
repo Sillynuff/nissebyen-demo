@@ -1,0 +1,1 @@
+var e={auto:`Velg automatisk`,favorite:`Prioriter i boka`,keep:`Ta med i boka`,hide:`Skjul fra boka`},t={auto:`Plasser automatisk`,tracks:`Spor i snøen`,animals:`Dyrene du møtte`,fish:`Størst på kroken`,hunt:`På pakkejakt`,workshop:`Fra verkstedet`,calendar:`Bak lukene`,lantern:`Din lykt`,memories:`Eget oppslag`,together:`Før julehilsenen`};export{t as n,e as t};

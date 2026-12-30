@@ -1,0 +1,1 @@
+function e(e){let t,n;function r(){return n??=e().then(e=>t=e,e=>{throw n=null,e})}return{get value(){return t},get:r,warm(){n||r().catch(()=>{})}}}export{e as t};

@@ -1,0 +1,1 @@
+var e=new URL(`december-DoyzaV_S.svg`,import.meta.url).href;export{e as t};
